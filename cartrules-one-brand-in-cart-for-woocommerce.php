@@ -3,7 +3,7 @@
  * Plugin Name:          CartRules One Brand in Cart for WooCommerce
  * Plugin URI:           https://cartrules.com/product/cartrules-one-brand-in-cart-for-woocommerce/
  * Description:          Restrict the WooCommerce cart to products from a single brand at a time.
- * Version:              1.0.6
+ * Version:              1.1.0
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -47,6 +47,9 @@ function cartrules_obic_init() {
 	new CartRules_OBIC_Cart_Restriction();
 
 	require_once CARTRULES_OBIC_PLUGIN_DIR . 'includes/cartrules-obic-settings.php';
+
+	require_once CARTRULES_OBIC_PLUGIN_DIR . 'includes/class-cartrules-pro-suggestions.php';
+	CartRules_Pro_Suggestions::init( 'obic', CARTRULES_OBIC_PLUGIN_FILE );
 
 	add_filter( 'woocommerce_get_settings_pages', 'cartrules_obic_register_settings_tab' );
 }
