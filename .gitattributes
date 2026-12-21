@@ -4,3 +4,4 @@
 /screenshots export-ignore
 /screenshots.json export-ignore
 docs.md export-ignore
+/.wordpress-org/blueprints export-ignore
